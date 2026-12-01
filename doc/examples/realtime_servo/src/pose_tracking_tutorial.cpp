@@ -248,7 +248,7 @@ int main(int argc, char* argv[])
 
   // Follow the trajectory
 
-  const double publish_period = 0.15;
+  const double publish_period = 0.25;
   rclcpp::WallRate rate(1.0 / publish_period);
 
   // The path needs to be reversed since the last point in the path is where we want to start.

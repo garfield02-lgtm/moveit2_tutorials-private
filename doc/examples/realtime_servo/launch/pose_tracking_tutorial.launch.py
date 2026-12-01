@@ -150,11 +150,13 @@ def generate_launch_description():
 
     return launch.LaunchDescription(
         [
-            rviz_node,
-            ros2_control_node,
-            joint_state_broadcaster_spawner,
-            panda_arm_controller_spawner,
             servo_node,
+            ros2_control_node,
+            rviz_node,
+            panda_arm_controller_spawner,
+           
+            joint_state_broadcaster_spawner,
+            
             container,
             launch.actions.TimerAction(period=8.0, actions=[demo_node]),
         ]
